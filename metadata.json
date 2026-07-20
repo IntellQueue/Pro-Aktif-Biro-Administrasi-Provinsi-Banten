@@ -1,0 +1,6 @@
+{
+  "name": "ProAktif",
+  "description": "Sistem Protokol & Koordinasi Pimpinan Daerah ProAktif Provinsi Banten dengan integrasi palet warna modern berenergi tinggi",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
